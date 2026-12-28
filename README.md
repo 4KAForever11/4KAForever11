@@ -101,20 +101,11 @@
 ### 📊 GitHub 统计 / GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/4KAForever11">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=4KAForever11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=4KAForever11&show_icons=true&theme=default&hide_border=true" />
-      <img height="175" src="https://github-readme-stats.vercel.app/api?username=4KAForever11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-    </picture>
-  </a>
-  <a href="https://github.com/4KAForever11">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=4KAForever11&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=4KAForever11&layout=compact&theme=default&hide_border=true" />
-      <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=4KAForever11&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="GitHub Stats & Top Languages" src="./assets/stats-light.svg" width="100%" />
+  </picture>
 </div>
 
 ---
