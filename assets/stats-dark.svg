@@ -22,7 +22,7 @@
   <g transform="translate(28, 130)">
     <rect width="256" height="56" rx="8" fill="#111E31" stroke="#1E3A5F"/>
     <text x="16" y="24" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="12">获得标星 / Total Stars</text>
-    <text x="16" y="46" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="20" font-weight="700">21</text>
+    <text x="16" y="46" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="20" font-weight="700">22</text>
   </g>
   <g transform="translate(300, 130)">
     <rect width="257" height="56" rx="8" fill="#111E31" stroke="#1E3A5F"/>
