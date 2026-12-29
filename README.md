@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/Email-4kaforever11%40gmail.com-14B8A6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/4KAForever11?tab=repositories">
-    <img src="https://img.shields.io/badge/Repos-38%20Public-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
+    <img src="https://img.shields.io/badge/Repos-39%20Public-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
   </a>
 </div>
 
@@ -42,31 +42,31 @@
     <td width="50%" valign="top">
       <a href="https://github.com/4KAForever11/IndexTranslate-desktop"><b>🌐 IndexTranslate-desktop</b></a><br />
       <sub><code>Python</code> · <code>Windows Desktop</code></sub><br /><br />
-      面向 bilibili Index-Translate API 的 Windows 桌面翻译客户端，支持文本/图片/长文本/PDF 翻译、术语表与本地 OpenAI 兼容代理。
+      面向 bilibili Index-Translate 公共 API 的 Windows 桌面翻译客户端，支持文本/图片/长文本/PDF 翻译、术语表、历史记录与本地 OpenAI 兼容代理。
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/4KAForever11/rust-dns-tool"><b>🦀 rust-dns-tool (RustDNS)</b></a><br />
       <sub><code>Rust</code> · <code>Windows</code> · <code>Network</code></sub><br /><br />
-      面向 Windows 的现代化高性能 Rust DNS 测速、切换与诊断工具，完整支持 IPv4 / IPv6 / DoH。
+      面向 Windows 的现代化高性能 Rust DNS 测速、切换、本地代理加速与诊断工具，完整支持 IPv4 / IPv6 / DoH / DoT / DoQ。
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/4KAForever11/redact-motion"><b>🎬 redact-motion</b></a><br />
-      <sub><code>Python</code> · <code>Computer Vision</code></sub><br /><br />
-      本地运行的 Windows 智能视频打码工具，支持车牌、人脸、文字及自定义物体的自动识别与动态追踪。
+      <a href="https://github.com/4KAForever11/lxmusic-nas-downloader"><b>🎵 lxmusic-nas-downloader</b></a><br />
+      <sub><code>JavaScript</code> · <code>NAS</code> · <code>Music</code></sub><br /><br />
+      洛雪音乐下载器，面向 NAS 与桌面环境的轻量音乐下载工具。
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/4KAForever11/MiMo-TTS-free"><b>🎙️ MiMo-TTS-free</b></a><br />
-      <sub><code>TypeScript</code> · <code>TTS</code> · <code>Desktop</code></sub><br /><br />
-      由小米 MiMo TTS API 驱动的 Windows 桌面语音合成工作室，开箱即用。
+      <a href="https://github.com/4KAForever11/Antigravity-Regional"><b>🌍 Antigravity-Regional</b></a><br />
+      <sub><code>JavaScript</code> · <code>Windows</code> · <code>Proxy</code></sub><br /><br />
+      Antigravity 地区限制页本地修复补丁（Windows），本地代理改写 <code>loadCodeAssist</code>，自动适配环境变量 / Windows 系统代理 / HTTP CONNECT 隧道。
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/4KAForever11/ValorantStore-Workers"><b>🎯 ValorantStore-Workers</b></a><br />
       <sub><code>JavaScript</code> · <code>Cloudflare Workers</code></sub><br /><br />
-      部署在 Cloudflare Workers 上的瓦罗兰特每日商店，支持 KV AES-256-GCM 加密、公网门禁与 Cookie 一键提取插件。
+      部署在 Cloudflare Workers 上的瓦罗兰特每日商店，支持公网账号密码门禁、KV AES-256-GCM 加密、Server 提醒与 Edge/Chrome Cookie 一键提取插件。
     </td>
   </tr>
 </table>
