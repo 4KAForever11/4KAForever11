@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/Email-4kaforever11%40gmail.com-14B8A6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/4KAForever11?tab=repositories">
-    <img src="https://img.shields.io/badge/Repos-39%20Public-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
+    <img src="https://img.shields.io/badge/Repos-40%20Public-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
   </a>
 </div>
 
