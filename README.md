@@ -102,9 +102,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4KAForever11/4KAForever11/d415db82a93d0d8a456174aef6b72fd576646b2a/assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/4KAForever11/4KAForever11/d415db82a93d0d8a456174aef6b72fd576646b2a/assets/stats-light.svg" />
-    <img alt="GitHub Stats & Top Languages" src="https://raw.githubusercontent.com/4KAForever11/4KAForever11/d415db82a93d0d8a456174aef6b72fd576646b2a/assets/stats-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4KAForever11/4KAForever11/664f542944efd9263d907f1b74286ab7e2ccbda4/assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/4KAForever11/4KAForever11/664f542944efd9263d907f1b74286ab7e2ccbda4/assets/stats-light.svg" />
+    <img alt="GitHub Stats & Top Languages" src="https://raw.githubusercontent.com/4KAForever11/4KAForever11/664f542944efd9263d907f1b74286ab7e2ccbda4/assets/stats-light.svg" width="100%" />
   </picture>
 </div>
 
