@@ -35,21 +35,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/4KAForever11/rust-dns-tool"><b>🦀 rust-dns-tool (RustDNS)</b></a><br />
+      <sub><code>Rust</code> · <code>Windows</code> · <code>Network</code></sub><br /><br />
+      面向 Windows 的现代化高性能 Rust DNS 测速、切换、本地代理加速与诊断工具，完整支持 IPv4 / IPv6 / DoH / DoT / DoQ。
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/4KAForever11/gh-proxy-next"><b>⚡ gh-proxy-next</b></a><br />
       <sub><code>JavaScript</code> · <code>Cloudflare Workers</code></sub><br /><br />
       GitHub 文件加速代理（Cloudflare Workers 重写版），支持 Release 资产、源码压缩包、Raw、Gist 与 <code>git clone</code>。
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/4KAForever11/IndexTranslate-desktop"><b>🌐 IndexTranslate-desktop</b></a><br />
       <sub><code>Python</code> · <code>Windows Desktop</code></sub><br /><br />
       面向 bilibili Index-Translate 公共 API 的 Windows 桌面翻译客户端，支持文本/图片/长文本/PDF 翻译、术语表、历史记录与本地 OpenAI 兼容代理。
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/4KAForever11/rust-dns-tool"><b>🦀 rust-dns-tool (RustDNS)</b></a><br />
-      <sub><code>Rust</code> · <code>Windows</code> · <code>Network</code></sub><br /><br />
-      面向 Windows 的现代化高性能 Rust DNS 测速、切换、本地代理加速与诊断工具，完整支持 IPv4 / IPv6 / DoH / DoT / DoQ。
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/4KAForever11/lxmusic-nas-downloader"><b>🎵 lxmusic-nas-downloader</b></a><br />
